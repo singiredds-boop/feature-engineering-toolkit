@@ -1,0 +1,8 @@
+featuretools
+tsfresh
+sklearn
+pandas
+jupyter
+matplotlib
+numpy
+pandas
